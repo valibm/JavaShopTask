@@ -15,4 +15,11 @@ public class ElectronicProduct extends Product {
     public void setWarranty(byte warranty) {
         this.warranty = warranty;
     }
+
+    @Override
+    public String toString() {
+        return "ElectronicProduct{" +
+                "warranty=" + warranty +
+                "} " + super.toString();
+    }
 }
